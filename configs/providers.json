@@ -1,0 +1,263 @@
+{
+  "version": "1.0",
+  "description": "Mỗi provider định nghĩa: format (openai|gemini|claude|ollama), base_url env var, api_key env var, model mặc định, hỗ trợ vision.",
+  "providers": {
+    "openai": {
+      "name": "OpenAI",
+      "format": "openai",
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url_env": "OPENAI_BASE_URL",
+      "default_base_url": "https://api.openai.com/v1",
+      "default_model": "gpt-4o",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "gemini": {
+      "name": "Google Gemini",
+      "format": "gemini",
+      "api_key_env": "GOOGLE_API_KEY",
+      "default_model": "gemini-2.5-pro",
+      "vision": true,
+      "endpoint": "generateContent"
+    },
+    "anthropic": {
+      "name": "Anthropic Claude",
+      "format": "claude",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "base_url_env": "ANTHROPIC_BASE_URL",
+      "default_base_url": "https://api.anthropic.com",
+      "default_model": "claude-sonnet-4-5-20250929",
+      "vision": true,
+      "endpoint": "/v1/messages"
+    },
+    "openrouter": {
+      "name": "OpenRouter",
+      "format": "openai",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "base_url_env": "OPENROUTER_BASE_URL",
+      "default_base_url": "https://openrouter.ai/api/v1",
+      "default_model": "openai/gpt-4o",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "groq": {
+      "name": "Groq",
+      "format": "openai",
+      "api_key_env": "GROQ_API_KEY",
+      "base_url_env": "GROQ_BASE_URL",
+      "default_base_url": "https://api.groq.com/openai/v1",
+      "default_model": "llama-3.2-90b-vision-preview",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "deepseek": {
+      "name": "DeepSeek",
+      "format": "openai",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "base_url_env": "DEEPSEEK_BASE_URL",
+      "default_base_url": "https://api.deepseek.com/v1",
+      "default_model": "deepseek-chat",
+      "vision": false,
+      "endpoint": "/chat/completions"
+    },
+    "together": {
+      "name": "Together AI",
+      "format": "openai",
+      "api_key_env": "TOGETHER_API_KEY",
+      "base_url_env": "TOGETHER_BASE_URL",
+      "default_base_url": "https://api.together.xyz/v1",
+      "default_model": "meta-llama/Llama-3.2-90B-Vision-Instruct-Turbo",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "fireworks": {
+      "name": "Fireworks AI",
+      "format": "openai",
+      "api_key_env": "FIREWORKS_API_KEY",
+      "base_url_env": "FIREWORKS_BASE_URL",
+      "default_base_url": "https://api.fireworks.ai/inference/v1",
+      "default_model": "accounts/fireworks/models/llama-v3p2-90b-vision-instruct",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "mistral": {
+      "name": "Mistral AI",
+      "format": "openai",
+      "api_key_env": "MISTRAL_API_KEY",
+      "base_url_env": "MISTRAL_BASE_URL",
+      "default_base_url": "https://api.mistral.ai/v1",
+      "default_model": "pixtral-12b-2409",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "perplexity": {
+      "name": "Perplexity",
+      "format": "openai",
+      "api_key_env": "PERPLEXITY_API_KEY",
+      "base_url_env": "PERPLEXITY_BASE_URL",
+      "default_base_url": "https://api.perplexity.ai",
+      "default_model": "llama-3.1-sonar-small-128k-online",
+      "vision": false,
+      "endpoint": "/chat/completions"
+    },
+    "cohere": {
+      "name": "Cohere",
+      "format": "openai",
+      "api_key_env": "COHERE_API_KEY",
+      "base_url_env": "COHERE_BASE_URL",
+      "default_base_url": "https://api.cohere.ai/v1",
+      "default_model": "command-r-plus",
+      "vision": false,
+      "endpoint": "/chat/completions"
+    },
+    "xai": {
+      "name": "xAI (Grok)",
+      "format": "openai",
+      "api_key_env": "XAI_API_KEY",
+      "base_url_env": "XAI_BASE_URL",
+      "default_base_url": "https://api.x.ai/v1",
+      "default_model": "grok-2-vision-1212",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "cerebras": {
+      "name": "Cerebras",
+      "format": "openai",
+      "api_key_env": "CEREBRAS_API_KEY",
+      "base_url_env": "CEREBRAS_BASE_URL",
+      "default_base_url": "https://api.cerebras.ai/v1",
+      "default_model": "llama-3.3-70b",
+      "vision": false,
+      "endpoint": "/chat/completions"
+    },
+    "nvidia": {
+      "name": "NVIDIA NIM",
+      "format": "openai",
+      "api_key_env": "NVIDIA_API_KEY",
+      "base_url_env": "NVIDIA_BASE_URL",
+      "default_base_url": "https://integrate.api.nvidia.com/v1",
+      "default_model": "meta/llama-3.1-70b-instruct",
+      "vision": false,
+      "endpoint": "/chat/completions"
+    },
+    "hyperbolic": {
+      "name": "Hyperbolic",
+      "format": "openai",
+      "api_key_env": "HYPERBOLIC_API_KEY",
+      "base_url_env": "HYPERBOLIC_BASE_URL",
+      "default_base_url": "https://api.hyperbolic.xyz/v1",
+      "default_model": "Qwen/Qwen2-VL-7B-Instruct",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "siliconflow": {
+      "name": "SiliconFlow",
+      "format": "openai",
+      "api_key_env": "SILICONFLOW_API_KEY",
+      "base_url_env": "SILICONFLOW_BASE_URL",
+      "default_base_url": "https://api.siliconflow.cn/v1",
+      "default_model": "Qwen/Qwen2-VL-72B-Instruct",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "ark": {
+      "name": "Volcengine Ark",
+      "format": "openai",
+      "api_key_env": "ARK_API_KEY",
+      "base_url_env": "ARK_BASE_URL",
+      "default_base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "default_model": "ep-20240620-doubao-vision",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "dashscope": {
+      "name": "Alibaba DashScope (Qwen)",
+      "format": "openai",
+      "api_key_env": "DASHSCOPE_API_KEY",
+      "base_url_env": "DASHSCOPE_BASE_URL",
+      "default_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "default_model": "qwen-vl-plus",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "zhipu": {
+      "name": "Zhipu GLM",
+      "format": "openai",
+      "api_key_env": "ZHIPU_API_KEY",
+      "base_url_env": "ZHIPU_BASE_URL",
+      "default_base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "default_model": "glm-4v-plus",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "moonshot": {
+      "name": "Moonshot Kimi",
+      "format": "openai",
+      "api_key_env": "MOONSHOT_API_KEY",
+      "base_url_env": "MOONSHOT_BASE_URL",
+      "default_base_url": "https://api.moonshot.cn/v1",
+      "default_model": "moonshot-v1-8k-vision-preview",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "iflow": {
+      "name": "iFlow (Qwen proxy)",
+      "format": "openai",
+      "api_key_env": "IFLOW_API_KEY",
+      "base_url_env": "IFLOW_BASE_URL",
+      "default_base_url": "https://apis.iflow.cn/v1",
+      "default_model": "qwen-vl-max",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "qwen": {
+      "name": "Qwen Portal",
+      "format": "openai",
+      "api_key_env": "QWEN_API_KEY",
+      "base_url_env": "QWEN_BASE_URL",
+      "default_base_url": "https://portal.qwen.ai/v1",
+      "default_model": "qwen-vl-max",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "github": {
+      "name": "GitHub Models",
+      "format": "openai",
+      "api_key_env": "GITHUB_TOKEN",
+      "base_url_env": "GITHUB_BASE_URL",
+      "default_base_url": "https://api.githubcopilot.com",
+      "default_model": "gpt-4o",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "vercel": {
+      "name": "Vercel AI Gateway",
+      "format": "openai",
+      "api_key_env": "VERCEL_API_KEY",
+      "base_url_env": "VERCEL_BASE_URL",
+      "default_base_url": "https://ai-gateway.vercel.sh/v1",
+      "default_model": "openai/gpt-4o",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    },
+    "ollama": {
+      "name": "Ollama (local)",
+      "format": "ollama",
+      "base_url_env": "OLLAMA_BASE_URL",
+      "default_base_url": "http://localhost:11434",
+      "default_model": "llama3.2-vision",
+      "vision": true,
+      "endpoint": "/api/chat"
+    },
+    "custom": {
+      "name": "Custom OpenAI-compatible",
+      "format": "openai",
+      "api_key_env": "CUSTOM_API_KEY",
+      "base_url_env": "CUSTOM_BASE_URL",
+      "model_env": "CUSTOM_MODEL",
+      "default_model": "gpt-4o",
+      "vision": true,
+      "endpoint": "/chat/completions"
+    }
+  }
+}

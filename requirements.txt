@@ -1,0 +1,25 @@
+# Core
+python-dotenv>=1.0.0
+requests>=2.31.0
+Pillow>=10.0.0
+
+# OpenAI (dùng cho openai, openrouter, groq, deepseek, together, ...)
+openai>=1.30.0
+
+# Google Gemini
+google-genai>=0.3.0
+
+# Anthropic Claude
+anthropic>=0.30.0
+
+# CLI
+rich>=13.0.0
+
+# API Server
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+python-multipart>=0.0.9
+
+# Browser automation (thay thế Selenium)
+playwright>=1.40.0

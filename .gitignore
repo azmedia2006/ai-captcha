@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Virtual env
+venv/
+env/
+ENV/
+.venv/
+
+# Logs
+logs/
+*.log
+
+# Data
+data/screenshots/*
+data/successful_solves/*
+!data/screenshots/.gitkeep
+!data/successful_solves/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test / temp files
+_test_*.py
+_*.py
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# Screenshots tạm từ API server
+api_*.png
+api_*.jpg
+api_*.gif
+api_*.webp
+
+# Coverage / pytest
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
